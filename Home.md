@@ -7,4 +7,6 @@ In very high level , clojucture intends to provide building block utilities for 
 * Operation
 > They would focus on regulatory reporting, asset tagging, ongoing deal monitoring. ~ to automate reporting/accounting process
 
-While there are different trading/structuring/regulatory rules in each market, it is very hard to build an universal solution dedicate to certain user. Clojucture would use namespace `local` to accommodate country specific/market specific/product specific rules 
+While there are different trading/structuring/regulatory rules in each market, it is very hard to build an universal solution dedicate to certain user. Clojucture would use namespace `local` to accommodate country specific/market specific/product specific rules .
+* [China ABS](https://github.com/yellowbean/clojucture/wiki/%E4%B8%AD%E5%9B%BDABS%E4%BA%A7%E5%93%81) (Working in progress)
+ 
