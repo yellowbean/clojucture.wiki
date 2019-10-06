@@ -8,6 +8,7 @@
 |clojucture.bond|includes different types of `bonds` will be structured in a deal.
 |clojucture.core|nothing here 
 |clojucture.expense|includes different types of `expenses` will be structured in a deal.
+|clojucture.local| functions that are country wise framework to build a deal|
 |clojucture.pool|`pool` related functions.
 |clojucture.server|an REST server interface that can read deal / perform deal analysis.
 |clojucture.spv|an abstraction of SPV/deal, which holds one or more `pool` and `bonds` and a `waterfall`/distribution rules.
