@@ -5,7 +5,7 @@
 |clojucture.account|includes different `account` types. Accounts used to be collect cashes and distribute cash to liability side of the `deal`
 |clojucture.asset|includes different `asset` types. These assets will be in `pool` and can be projected cashflow from.
 |clojucture.assumption|includes assumption related functions to create assumptions. These assumptions will applied in `pool` level to project cashflows in a stressed way.
-|clojucture.bond|includes different types of `bonds` will be structured in a deal.
+|[clojucture.tranche](https://github.com/yellowbean/clojucture/wiki/Tranches)|includes different types of `bonds` will be structured in a deal.
 |clojucture.core|nothing here 
 |clojucture.expense|includes different types of `expenses` will be structured in a deal.
 |clojucture.local| functions that are country wise framework to build a deal|
